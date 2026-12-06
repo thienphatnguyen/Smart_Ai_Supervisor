@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & API Keys
+key
+.env
+
+# OS & Backups
+.DS_Store
+*.bak
+*.tmp
+
+# Model weights (auto-downloaded by Ultralytics)
+*.pt
+
+# Runtime data, logs, evidence & private face samples
+evidence/
+audio_evidence/
+uploads/
+logs/
+face_samples/
+face_db.json
+face_enc_cache.npy
+data.sqlite
+data.sqlite-shm
+data.sqlite-wal
